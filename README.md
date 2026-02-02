@@ -13,14 +13,15 @@ A Python-based API wrapper and FastAPI REST service for managing DNS host config
 
 1. **Clone the repository**:
    ```bash
-   git clone <your-repo-url>
-   cd huawei-agy
+   git clone https://github.com/rifandyzv/huawei-router-dns-api-wrapper.git
    ```
 
-2. **Set up virtual environment**:
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
+2. **Set up environment variables**:
+   Create a `.env` file with your router credentials (required by `huawei_dns_wrapper.py`):
+   ```env
+   ROUTER_IP=192.168.1.1
+   ROUTER_USER=telecomadmin
+   ROUTER_PASS=admintelecom
    ```
 
 3. **Install dependencies**:
